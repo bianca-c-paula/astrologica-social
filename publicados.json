@@ -552,5 +552,9 @@
   "1202-reel-ritmo": {
     "em": "2026-12-02T20:02-03:00",
     "erro": "17841432151896669/media: (#100) The param alt_text is not supported for REEL"
+  },
+  "1202-story": {
+    "em": "2026-12-02T21:02-03:00",
+    "link": "story:18103829303432809"
   }
 }
