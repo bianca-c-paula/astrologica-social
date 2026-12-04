@@ -87,36 +87,6 @@
   "legenda": "Cupom fiscal da libriana. Sem troca, sem devolução.\n\nMarca a libriana que vai se reconhecer.\n\n#signos #libra #memes #memesdesignos #astrologia"
  },
  {
-  "id": "0929-jessica-colab",
-  "quando": "2026-09-29T20:00",
-  "imagens": [
-   "jessica-colab-00.jpg",
-   "jessica-colab-01.jpg",
-   "jessica-colab-02.jpg",
-   "jessica-colab-03.jpg"
-  ],
-  "legenda": "Essa é a Jessica, a @_jessica_butterfly_. Ela joga tarot e baralho cigano e atende pelo WhatsApp.\n\nOs valores tão nos slides. Pra chamar ela é só clicar no link da bio.\n\n#tarot #tarô #baralhocigano #leituradetarot #tarotonline",
-  "marcar": {
-   "0": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.7,
-     "y": 0.45
-    }
-   ],
-   "3": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.75,
-     "y": 0.68
-    }
-   ]
-  },
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
- },
- {
   "id": "0930-mago",
   "quando": "2026-09-30T12:30",
   "imagens": [
@@ -296,26 +266,6 @@
   "legenda": "Quem fez o tarot que a gente lê hoje.\n\nÉliphas Lévi inventou a leitura ocultista. Antes se chamava Alphonse-Louis Constant: foi diácono, largou a batina, virou socialista e foi preso duas vezes (1841 e 1847) por livros contra a miséria e a monarquia.\n\nPamela Colman Smith nasceu em Londres, cresceu na Jamaica e em Nova York e rodou a Inglaterra com uma companhia de teatro, contando histórias jamaicanas em cena. Em 1909 desenhou as 78 cartas do Rider-Waite: pagamento único, sem o nome na caixa. Morreu sem dinheiro, e o túmulo dela nunca foi encontrado.\n\nO Motherpeace (1981), de Karen Vogel e Vicki Noble, redesenhou o baralho: redondo, sem reis.\n\nRachel Pollack, mulher trans e ativista desde os anos 70, escreveu o livro que ensinou o tarot a quem lê hoje.\n\nO tarot sempre esteve do lado de quem foi perseguido.\n\n#tarot #tarô #historiadotarot #pamelacolmansmith #rachelpollack"
  },
  {
-  "id": "1006-jessica",
-  "quando": "2026-10-06T20:00",
-  "imagens": [
-   "1006-jessica.jpg"
-  ],
-  "legenda": "A Jessica, a @_jessica_butterfly_, tem uma leitura só pra amor: o Templo de Afrodite, R$ 75.\n\nPra chamar ela é só clicar no link da bio.\n\n#tarot #tarô #tarotdoamor #leituradetarot #tarotonline",
-  "marcar": {
-   "0": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.72,
-     "y": 0.4
-    }
-   ]
-  },
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
- },
- {
   "id": "1007-eremita",
   "quando": "2026-10-07T12:30",
   "imagens": [
@@ -393,26 +343,6 @@
    "1012-horo2-07.jpg"
   ],
   "legenda": "Horóscopo da semana, 12/10 a 18/10 · parte 2: Libra a Peixes.\n\nO destaque: na sexta, 16/10, Plutão volta a andar direto, em Aquário 3°, depois de cinco meses retrógrado. O que ficou parado desde maio começa a se mexer. Vênus segue retrógrada em Escorpião até 13/11.\n\nCalculado com a posição real dos planetas, pelas casas a partir do seu signo. Se souber o Ascendente, lê pelos dois.\n\nComenta o seu signo.\n\n#horoscopo #horoscopodasemana #astrologia #signos #plutao"
- },
- {
-  "id": "1013-jessica",
-  "quando": "2026-10-13T20:00",
-  "imagens": [
-   "1013-jessica.jpg"
-  ],
-  "legenda": "Além do tarot, a Jessica, a @_jessica_butterfly_, joga baralho cigano. Uma pergunta é R$ 18, três é R$ 35.\n\nPra chamar ela é só clicar no link da bio.\n\n#baralhocigano #tarot #tarô #leituradetarot #tarotonline",
-  "marcar": {
-   "0": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.72,
-     "y": 0.4
-    }
-   ]
-  },
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
  },
  {
   "id": "1008-aspectos",
@@ -519,26 +449,6 @@
   "story": "1019-story.jpg"
  },
  {
-  "id": "1020-jessica",
-  "quando": "2026-10-20T20:00",
-  "imagens": [
-   "1020-jessica.jpg"
-  ],
-  "legenda": "A Jessica, a @_jessica_butterfly_, tem uma leitura só pra dinheiro, a Financeiro.\n\nPra chamar ela é só clicar no link da bio.\n\nSe você pudesse fazer uma pergunta só sobre dinheiro, qual seria?\n\n#tarot #tarô #tarotonline #leituradetarot #cartomante #taróloga #tarotfinanceiro #dinheiro #prosperidade #astrologica",
-  "marcar": {
-   "0": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.75,
-     "y": 0.35
-    }
-   ]
-  },
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
- },
- {
   "id": "1020-story",
   "quando": "2026-10-20T20:15",
   "story": "1020-story.jpg"
@@ -562,17 +472,6 @@
   "id": "1021-story",
   "quando": "2026-10-21T20:15",
   "story": "1021-story.jpg"
- },
- {
-  "id": "1022-temperanca",
-  "quando": "2026-10-22T20:00",
-  "imagens": [
-   "1022-temperanca.jpg"
-  ],
-  "legenda": "A Temperança (XIV). O anjo passa a água de uma taça pra outra, devagar, sem derramar. Um pé na água, outro na terra.\n\nÉ a carta da semana em que Mercúrio fica retrógrado (sábado 24/10): não é parar, é dosar. Reler antes de mandar. Medir antes de misturar.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nQual é a sua carta? Comenta.\n\n#tarot #tarô #tarotonline #temperanca #arcanosmaiores #leituradetarot #cartomante #mercurioretrogrado #tarotdodia #astrologica",
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
  },
  {
   "id": "1022-story",
@@ -665,40 +564,9 @@
   "story": "1027-horo-story.jpg"
  },
  {
-  "id": "1027-jessica",
-  "quando": "2026-10-27T20:00",
-  "imagens": [
-   "1027-jessica.jpg"
-  ],
-  "legenda": "A leitura mais completa da Jessica, a @_jessica_butterfly_, é a Mesa Real.\n\nPra chamar ela é só clicar no link da bio.\n\nMarca quem precisa de uma mesa real na vida.\n\n#tarot #tarô #tarotonline #leituradetarot #cartomante #taróloga #mesareal #baralhocigano #tarotbrasil #astrologica",
-  "marcar": {
-   "0": [
-    {
-     "username": "_jessica_butterfly_",
-     "x": 0.6,
-     "y": 0.3
-    }
-   ]
-  },
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ]
- },
- {
   "id": "1027-story",
   "quando": "2026-10-27T20:15",
   "story": "1027-story.jpg"
- },
- {
-  "id": "1028-jessica",
-  "quando": "2026-10-28T20:00",
-  "imagens": [
-   "1028-jessica.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "A Jessica, a @_jessica_butterfly_, tem uma leitura só pra relação: a Amor.\n\nNão é \"ele vai voltar?\". É o que está em jogo entre vocês, o que é seu e o que é da outra pessoa, e o que você decide com isso.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nMarca quem precisa de uma leitura dessas.\n\n#tarot #tarô #tiragem #leituradetarot #amor #relacionamento #astrologia #signos #riderwaite #astrologica"
  },
  {
   "id": "1028-story",
@@ -814,18 +682,6 @@
   "id": "1102-horo-story",
   "quando": "2026-11-02T20:15",
   "story": "1102-horo-story.jpg"
- },
- {
-  "id": "1103-jessica",
-  "quando": "2026-11-03T20:00",
-  "imagens": [
-   "1103-jessica.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Baralho cigano e tarot são baralhos diferentes, e a Jessica, a @_jessica_butterfly_, joga os dois.\n\nO baralho cigano tem 36 cartas com cenas do dia a dia, como casa, navio, chave e âncora. A resposta vem direta, sobre a situação concreta. O tarot tem 78 cartas e mostra mais o caminho que leva até ali.\n\nPra tirar com ela, o link está na bio.\n\nQual você prefere, tarot ou baralho cigano? Comenta.\n\n#baralhocigano #tarot #lenormand #cartomancia",
-  "alt": "Grade com as 36 cartas do baralho cigano numeradas e uma foto da Jessica, com o texto: não é tarot."
  },
  {
   "id": "1103-story",
@@ -1003,18 +859,6 @@
   "alt": "Vênus e Marte no WhatsApp: conversa de celular no grupo céu de terça. Marte: tô em Leão, bora fazer alguma coisa? Vênus: tô em Libra, bora, mas com calma e bem vestida. Marte: já tô na porta. Vênus: Marte, são 4 da manhã. Marte: o sextil é às 4h, não fui eu que marquei. Ao lado, a carta Os Enamorados colada com fita, fundo lilás."
  },
  {
-  "id": "1111-jessica",
-  "quando": "2026-11-11T20:00",
-  "imagens": [
-   "1111-jessica.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Tarot de perguntas objetivas: com a Jessica, a @_jessica_butterfly_, você escolhe uma, três ou sete perguntas.\n\nVocê traz a pergunta do jeito que ela está na sua cabeça e ela abre as cartas pra cada uma. Uma pergunta serve pra uma dúvida só. Com três ou sete dá pra olhar um assunto por vários lados.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nQuantas perguntas você faria? Comenta 1, 3 ou 7.\n\n#tarot #leituradetarot #tarotonline #taróloga",
-  "alt": "Contorno de carta de tarô em linha rosa sobre fundo ameixa com a foto da Jessica em tons de rosa. Texto: você traz a pergunta, a Jessica abre as cartas."
- },
- {
   "id": "1112-reel-cartaplaneta",
   "quando": "2026-11-12T20:00",
   "video": "1112-reel-cartaplaneta.mp4",
@@ -1165,18 +1009,6 @@
   "story": "1116-horo-story.jpg"
  },
  {
-  "id": "1117-jessica-financeiro",
-  "quando": "2026-11-17T20:00",
-  "imagens": [
-   "1117-jessica-financeiro.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Tarot financeiro com a Jessica, a @_jessica_butterfly_: a leitura Financeiro é a tiragem dela só pra dinheiro.\n\nA planilha você já fez, agora falta a tiragem. Você leva a pergunta sobre trabalho, conta ou plano do jeito que ela está hoje, e a Jessica abre as cartas pra ela. As cartas ficam na mesa e a decisão continua sua.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nQual assunto de dinheiro você levaria? Comenta trabalho, conta ou plano.\n\n#tarotfinanceiro #tarot #leituradetarot #tarotonline",
-  "alt": "Tarot financeiro: contorno de carta de tarô em linha rosa sobre fundo ameixa com a foto da Jessica em tons de rosa e três moedas desenhadas em linha. Texto: a planilha você já fez, falta a tiragem."
- },
- {
   "id": "1118-reel-namao",
   "quando": "2026-11-18T20:00",
   "video": "1118-reel-namao.mp4",
@@ -1189,18 +1021,6 @@
   "video": "1119-reel-planeta.mp4",
   "capa": "1119-reel-planeta-capa.jpg",
   "legenda": "Planeta regente de cada signo: onde ele está hoje, quinta 19/11.\n\nÁries, Escorpião, Sagitário e Peixes, hoje vocês dividem o mesmo endereço. Marte e Júpiter estão em Leão, que no tarot é A Força. Vênus está em Libra, em casa, com A Justiça. Mercúrio e o Sol estão em Escorpião, com A Morte. Saturno está em Áries, com O Imperador. A Lua passa o dia em Peixes, com A Lua.\n\nSão os regentes tradicionais: Marte pra Áries e Escorpião, Vênus pra Touro e Libra, Mercúrio pra Gêmeos e Virgem, a Lua pra Câncer, o Sol pra Leão, Júpiter pra Sagitário e Peixes, Saturno pra Capricórnio e Aquário.\n\nManda esse Reel pra amiga de Áries, Escorpião, Sagitário ou Peixes.\n\nQuer o seu mapa completo? Comenta MAPA.\n\n#planetaregente #signos #astrologia #tarot"
- },
- {
-  "id": "1120-jessica-afrodite",
-  "quando": "2026-11-20T20:00",
-  "imagens": [
-   "1120-jessica-afrodite.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Templo de Afrodite tarot com a Jessica, a @_jessica_butterfly_: é a tiragem dela só pro amor.\n\nNo amor quem decide é você, as cartas ajudam a ver. Você leva a pergunta do jeito que ela está na sua cabeça, sobre alguém, sobre você ou sobre o que você quer daqui pra frente, e a Jessica abre as cartas pra ela.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nJá sabe qual seria a sua pergunta? Comenta um 💗.\n\n#templodeafrodite #tarotdoamor #leituradetarot #tarot",
-  "alt": "Templo de Afrodite tarot: contorno de carta em linha rosa sobre fundo ameixa com a foto da Jessica em tons de rosa, uma concha em linha e o símbolo de Vênus. Texto: no amor quem decide é você, as cartas ajudam a ver."
  },
  {
   "id": "1121-reel-tres-cartas",
@@ -1331,18 +1151,6 @@
   "story": "1130-horo-story.jpg"
  },
  {
-  "id": "1201-jessica-cruzada",
-  "quando": "2026-12-01T20:00",
-  "imagens": [
-   "1201-jessica-cruzada.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Tiragem de tarot em cruz com a Jessica, a @_jessica_butterfly_: a Cruzada.\n\nVocê chega com a dúvida e ela abre a cruz. As cartas vão se encontrando em volta da sua pergunta, e a Jessica lê com você o que cada uma traz. O próximo passo quem escolhe é você.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nQual pergunta você levaria pra cruz? Comenta aqui.\n\n#tiragemdetarot #tarot #leituradetarot #tarotonline",
-  "alt": "Tiragem de tarot em cruz com a Jessica: a foto dela em tons de rosa dentro de um contorno de carta em linha rosa sobre fundo ameixa, e cinco cartinhas desenhadas em cruz ao lado. Texto: você chega com a dúvida, ela abre a cruz."
- },
- {
   "id": "1201-story",
   "quando": "2026-12-01T20:15",
   "story": "1201-story.jpg"
@@ -1359,18 +1167,6 @@
   "id": "1202-story",
   "quando": "2026-12-02T20:15",
   "story": "1202-story.jpg"
- },
- {
-  "id": "1203-jessica-cigano",
-  "quando": "2026-12-03T20:00",
-  "imagens": [
-   "1203-jessica-cigano.jpg"
-  ],
-  "colaboradores": [
-   "_jessica_butterfly_"
-  ],
-  "legenda": "Baralho cigano com a Jessica, a @_jessica_butterfly_: as 36 cartas do Lenormand.\n\nMesma pergunta, outro baralho. Além do tarot, a Jessica joga o baralho cigano, que tem 36 cartas e um jeito próprio de responder. Dá pra levar uma pergunta só ou algumas, do jeito que ela está na sua cabeça.\n\nTiragem com a @_jessica_butterfly_: link da bio.\n\nVocê já jogou cigano alguma vez? Comenta sim ou não.\n\n#baralhocigano #lenormand #leituradetarot #tarotonline",
-  "alt": "Baralho cigano com a Jessica: a foto dela em tons de rosa dentro de um contorno de carta em linha rosa, ao lado uma grade de 36 cartinhas desenhadas em linha. Texto: mesma pergunta, outro baralho."
  },
  {
   "id": "1203-story",
