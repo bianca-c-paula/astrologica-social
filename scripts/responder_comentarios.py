@@ -7,7 +7,7 @@ dá pra responder com fato:
   comentário com signo   → casa solar + texto do horóscopo da semana (horoscopo.json,
                            exportado pelo horoscopo_linhas.py toda segunda)
   pergunta sobre o mapa  → PDF, preço e link da bio
-  pergunta sobre tiragem → Jessica (@_jessica_butterfly_)
+  pergunta sobre tiragem → tarot do site (myastrologica.me/tarot)
 
 O resto não recebe resposta automática: vai pra pendentes.json, que o relatório
 de segunda lista pra Bianca responder à mão. Registro em respondidos.json
@@ -47,7 +47,7 @@ RAIZES = [r"\barie[sn]|\bariano|\bariana", r"\btouro\b|\btaurin", r"\bgemeos\b|\
           r"\bcancer\b|\bcancerian", r"\bleao\b|\bleonin", r"\bvirgem\b|\bvirginian",
           r"\blibra\b|\blibrian", r"\bescorpi", r"\bsagit", r"\bcapric", r"\baquari", r"\bpeixes\b|\bpiscian"]
 MAPA = re.compile(r"\bmapa\b|\bpdf\b|hora (de nascimento|que nasci)|nao sei (a|minha) hora|quanto (custa|e|é)|\bvalor\b|\bpreco\b")
-TIRAGEM = re.compile(r"\btiragem|\bconsulta|\bleitura|\bjessica|\bjogo de (tarot|taro|cartas)|\bbaralho cigano|\bagendar")
+TIRAGEM = re.compile(r"\btiragem|\bconsulta|\bleitura|\bjogo de (tarot|taro|cartas)|\bbaralho cigano|\bagendar")
 
 
 def call(method, path, **q):
@@ -102,7 +102,7 @@ def resposta(texto, semana):
         return ("O mapa astral completo é um PDF de 15 páginas, R$ 24,90, no link da bio (myastrologica.me). "
                 "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
     if TIRAGEM.search(t):
-        return "As tiragens são com a @_jessica_butterfly_: o link tá na bio, ou chama ela no direct."
+        return "A tiragem é no site, myastrologica.me/tarot (link da bio): a carta do dia é grátis."
     return None
 
 
