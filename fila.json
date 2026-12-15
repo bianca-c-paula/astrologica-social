@@ -1073,16 +1073,6 @@
   "story": "1120-lua-aries-story.jpg"
  },
  {
-  "id": "1122-sol-entra-sagitario-story",
-  "quando": "2026-11-22T09:00",
-  "story": "1122-sol-entra-sagitario-story.jpg"
- },
- {
-  "id": "1122-lua-touro-story",
-  "quando": "2026-11-22T09:00",
-  "story": "1122-lua-touro-story.jpg"
- },
- {
   "id": "1117-story",
   "quando": "2026-11-17T20:15",
   "story": "1117-story.jpg"
@@ -1098,26 +1088,6 @@
   "story": "1119-story.jpg"
  },
  {
-  "id": "1120-story",
-  "quando": "2026-11-20T20:15",
-  "story": "1120-story.jpg"
- },
- {
-  "id": "1121-story",
-  "quando": "2026-11-21T20:15",
-  "story": "1121-story.jpg"
- },
- {
-  "id": "1122-mapa-story",
-  "quando": "2026-11-22T12:45",
-  "story": "1122-mapa-story.jpg"
- },
- {
-  "id": "1122-story",
-  "quando": "2026-11-22T20:15",
-  "story": "1122-story.jpg"
- },
- {
   "id": "1130-horoscopo-parte1",
   "quando": "2026-11-30T20:00",
   "imagens": [
@@ -1130,20 +1100,6 @@
    "1130-horo1-06.jpg"
   ],
   "legenda": "Horóscopo da semana de 30 de novembro a 06 de dezembro para Áries, Touro, Gêmeos, Câncer, Leão e Virgem.\n\nNa segunda, 30/11, o Sol se alinha com Saturno, um bom dia pra firmar planos. Terça tem Lua Minguante em Virgem. Na sexta, 04/12, Vênus entra em Escorpião, e no domingo, 06/12, Mercúrio entra em Sagitário. Em cada slide, o que muda pra você e o melhor dia da semana.\n\nUma carta foi tirada pra cada signo, de verdade, e ela abre o seu slide.\n\nLibra a Peixes no próximo post.\n\nComenta seu signo que eu te mando a sua semana.\n\n#horoscopodasemana #horoscopo #signos #astrologia #tarot #venusemescorpiao #escorpiao #sagitario #mercurioemsagitario #cartasdetarot #astrologiabrasil"
- },
- {
-  "id": "1130-horoscopo-parte2",
-  "quando": "2026-11-30T20:05",
-  "imagens": [
-   "1130-horo2-00.jpg",
-   "1130-horo2-01.jpg",
-   "1130-horo2-02.jpg",
-   "1130-horo2-03.jpg",
-   "1130-horo2-04.jpg",
-   "1130-horo2-05.jpg",
-   "1130-horo2-06.jpg"
-  ],
-  "legenda": "Horóscopo da semana de 30 de novembro a 06 de dezembro para Libra, Escorpião, Sagitário, Capricórnio, Aquário e Peixes.\n\nNa segunda, 30/11, o Sol se alinha com Saturno, um bom dia pra firmar planos. Terça tem Lua Minguante em Virgem. Na sexta, 04/12, Vênus entra em Escorpião, e no domingo, 06/12, Mercúrio entra em Sagitário. Em cada slide, o que muda pra você e o melhor dia da semana.\n\nUma carta foi tirada pra cada signo, de verdade, e ela abre o seu slide.\n\nÁries a Virgem no post anterior.\n\nComenta seu signo que eu te mando a sua semana.\n\n#horoscopodasemana #horoscopo #signos #astrologia #tarot #venusemescorpiao #escorpiao #sagitario #mercurioemsagitario #cartasdetarot #astrologiabrasil"
  },
  {
   "id": "1130-horo-story",
@@ -1169,65 +1125,6 @@
   "story": "1202-story.jpg"
  },
  {
-  "id": "1203-story",
-  "quando": "2026-12-03T20:15",
-  "story": "1203-story.jpg"
- },
- {
-  "id": "1204-venus-entra-escorpiao",
-  "quando": "2026-12-04T20:00",
-  "video": "1204-venus-entra-escorpiao.mp4",
-  "capa": "1204-venus-entra-escorpiao-capa.jpg",
-  "legenda": "Vênus em Escorpião 2026: Vênus entrou em Escorpião hoje, sexta 04/12, às 6h.\n\nVênus foi morar no signo da carta A Morte e chegou de mudança, sem drama. Escorpião gosta do que é fundo e verdadeiro, e Vênus fala de afeto, prazer e dinheiro. No tarot da Golden Dawn a carta de Escorpião é A Morte, a carta do fim de um ciclo e do começo de outro. No Reel, a área da vida onde Vênus passa pra cada signo.\n\nManda esse Reel pra sua amiga de Escorpião.\n\nQuer o seu mapa completo? Comenta MAPA.\n\n#venusemescorpiao #venus #escorpiao #astrologia",
-  "alt": "Vênus em Escorpião 2026: a carta A Morte com contorno rosa sobre fundo ameixa e a pergunta onde Vênus em Escorpião cai pra você."
- },
- {
-  "id": "1204-story",
-  "quando": "2026-12-04T20:15",
-  "story": "1204-story.jpg"
- },
- {
-  "id": "1205-reel-dia",
-  "quando": "2026-12-05T20:00",
-  "video": "1205-reel-dia.mp4",
-  "capa": "1205-reel-dia-capa.jpg",
-  "legenda": "Dia da semana de cada signo: cada dia tem um planeta, e o planeta do seu signo te dá o seu dia.\n\nHoje é sábado, dia de Saturno, e Capricórnio e Aquário já acordaram com a agenda pronta. Pelos regentes tradicionais: Áries e Escorpião ficam com terça, de Marte. Touro e Libra com sexta, de Vênus. Gêmeos e Virgem com quarta, de Mercúrio. Câncer com segunda, da Lua. Leão com domingo, do Sol. Sagitário e Peixes com quinta, de Júpiter. Capricórnio e Aquário com sábado, de Saturno.\n\nQual é o seu dia? Manda esse Reel pra amiga de Capricórnio ou Aquário.\n\nQuer o seu mapa completo? Comenta MAPA.\n\n#signos #astrologia #planetas #tarot",
-  "alt": "Dia da semana de cada signo: a carta O Mundo com contorno rosa sobre fundo ameixa e a pergunta qual é o dia da semana do seu signo."
- },
- {
-  "id": "1205-story",
-  "quando": "2026-12-05T20:15",
-  "story": "1205-story.jpg"
- },
- {
-  "id": "1206-mapa",
-  "quando": "2026-12-06T12:30",
-  "imagens": [
-   "1206-mapa.jpg"
-  ],
-  "legenda": "Mapa astral completo em PDF: Sol, Lua, Ascendente e os planetas nas 12 casas, em 15 páginas, por R$ 24,90 em myastrologica.me.\n\nA hora muda o mapa: o relógio do dia em que você nasceu decide o seu Ascendente. Com data, hora e cidade, cada planeta é calculado pra aquele momento e aquele lugar, e cada parte vem explicada em linguagem simples.\n\nSe não sabe a hora, pergunta aqui que eu te digo como achar.\n\nComenta MAPA que eu te mando o link no direct.\n\n#mapaastral #mapaastralcompleto #ascendente #astrologia",
-  "alt": "Mapa astral completo em PDF: contorno de carta em linha rosa com um relógio e a linha do horizonte do ascendente, escrito ascendente PDF. Texto: a hora muda o mapa, não sabe a sua? Pergunta aqui."
- },
- {
-  "id": "1206-mapa-story",
-  "quando": "2026-12-06T12:45",
-  "story": "1206-mapa-story.jpg"
- },
- {
-  "id": "1206-mercurio-entra-sagitario",
-  "quando": "2026-12-06T20:00",
-  "imagens": [
-   "1206-mercurio-entra-sagitario.jpg"
-  ],
-  "legenda": "Mercúrio em Sagitário: Mercúrio entrou em Sagitário hoje, domingo 06/12, às 6h.\n\nMercúrio chegou e falou na lata. Ele cuida da conversa e das ideias, e em Sagitário pensa grande, fala com franqueza e gosta de assunto novo. A carta de Sagitário é A Temperança, a do anjo que passa a água de uma taça pra outra: falar o que pensa, na medida certa.\n\nComenta seu signo que eu te mando a sua semana.\n\n#mercurioemsagitario #mercurio #sagitario #astrologia",
-  "alt": "Mercúrio em Sagitário: contorno da carta XIV A Temperança em linha rosa com um balão de fala, o símbolo de Mercúrio e a flecha de Sagitário. Texto: Mercúrio chegou e falou na lata."
- },
- {
-  "id": "1206-story",
-  "quando": "2026-12-06T20:15",
-  "story": "1206-story.jpg"
- },
- {
   "id": "1130-sol-trigono-saturno-story",
   "quando": "2026-11-30T09:00",
   "story": "1130-sol-trigono-saturno-story.jpg"
@@ -1251,10 +1148,5 @@
   "id": "1204-mercurio-quadratura-jupiter-story",
   "quando": "2026-12-04T09:00",
   "story": "1204-mercurio-quadratura-jupiter-story.jpg"
- },
- {
-  "id": "1205-lua-escorpiao-story",
-  "quando": "2026-12-05T09:00",
-  "story": "1205-lua-escorpiao-story.jpg"
  }
 ]
