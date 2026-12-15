@@ -47,6 +47,7 @@ RAIZES = [r"\barie[sn]|\bariano|\bariana", r"\btouro\b|\btaurin", r"\bgemeos\b|\
           r"\bcancer\b|\bcancerian", r"\bleao\b|\bleonin", r"\bvirgem\b|\bvirginian",
           r"\blibra\b|\blibrian", r"\bescorpi", r"\bsagit", r"\bcapric", r"\baquari", r"\bpeixes\b|\bpiscian"]
 MAPA = re.compile(r"\bmapa\b|\bpdf\b|hora (de nascimento|que nasci)|nao sei (a|minha) hora|quanto (custa|e|é)|\bvalor\b|\bpreco\b")
+PREVISAO = re.compile(r"\b2027\b|\bprevis")
 TIRAGEM = re.compile(r"\btiragem|\bconsulta|\bleitura|\bjogo de (tarot|taro|cartas)|\bbaralho cigano|\bagendar")
 
 
@@ -92,6 +93,9 @@ def semana_atual(hoje):
 
 
 def resposta(texto, semana):
+    if PREVISAO.search(plano(texto)):
+        return ("A Previsão 2027 é um PDF com os trânsitos de 2027 no seu mapa, mês a mês, R$ 29,90 "
+                "em myastrologica.me/2027 (link da bio). Sem a hora de nascimento também dá.")
     i = signo_em(texto)
     if i is not None and semana:
         return f"{SIGNOS[i]} {GLIFO[i]} · {semana['casas'][i]}. {semana['textos'][i]} (semana {semana['titulo']})"
@@ -112,13 +116,19 @@ DM_MAPA = ("Oi! Aqui é a Astra, da Astrológica. Você comentou MAPA, então se
            "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
 
 
-def dm_mapa(comentario_id):
+DM_2027 = ("Oi! Aqui é a Astra, da Astrológica. Você comentou 2027, então segue o link: "
+           "https://myastrologica.me/previsao-2027?utm_source=ig_dm\n"
+           "É a sua previsão de 2027 mês a mês, calculada pelo seu mapa: PDF na hora, R$ 29,90, Pix ou cartão. "
+           "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
+
+
+def dm_mapa(comentario_id, texto=DM_MAPA):
     """Resposta privada (direct) a quem comentou. Uma mensagem por comentário, até 7 dias depois.
     Precisa da permissão instagram_manage_messages no token; sem ela devolve False e o
     bot segue só com a resposta pública."""
     try:
         call("POST", f"{IG}/messages", recipient=json.dumps({"comment_id": comentario_id}),
-             message=json.dumps({"text": DM_MAPA}))
+             message=json.dumps({"text": texto}))
         return True
     except RuntimeError as e:
         print(f"  direct não saiu: {e}")
@@ -154,7 +164,11 @@ def main():
                 return
             print(f"@{c['username']}: {c.get('text', '')[:60]!r}\n  → {r}")
             if not DRY:
-                direct = bool(MAPA.search(plano(c.get("text")))) and signo_em(c.get("text")) is None and dm_mapa(c["id"])
+                t = plano(c.get("text"))
+                if PREVISAO.search(t):
+                    direct = dm_mapa(c["id"], DM_2027)
+                else:
+                    direct = bool(MAPA.search(t)) and signo_em(c.get("text")) is None and dm_mapa(c["id"])
                 if direct:
                     r = "Te mandei o link no direct. Se não aparecer, olha em Solicitações de mensagem."
                 call("POST", f"{c['id']}/replies", message=r)
