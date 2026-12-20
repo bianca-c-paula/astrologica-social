@@ -95,7 +95,7 @@ def semana_atual(hoje):
 def resposta(texto, semana):
     if PREVISAO.search(plano(texto)):
         return ("Em myastrologica.me/2027 (link da bio) você descobre grátis a palavra do seu 2027 e o seu mês mais forte. "
-                "O PDF completo, mês a mês pelo seu mapa, é R$ 29,90. Sem a hora de nascimento também dá.")
+                "A leitura completa, mês a mês pelo seu mapa, também está lá. Sem a hora de nascimento também dá.")
     i = signo_em(texto)
     if i is not None and semana:
         return f"{SIGNOS[i]} {GLIFO[i]} · {semana['casas'][i]}. {semana['textos'][i]} (semana {semana['titulo']})"
@@ -103,7 +103,7 @@ def resposta(texto, semana):
         return f"{SIGNOS[i]} {GLIFO[i]} · o horóscopo da sua semana sai toda segunda às 20h aqui no feed."
     t = plano(texto)
     if MAPA.search(t):
-        return ("O mapa astral completo é um PDF de 15 páginas, R$ 24,90, no link da bio (myastrologica.me). "
+        return ("O mapa astral completo, em 15 páginas, está no link da bio (myastrologica.me). "
                 "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
     if TIRAGEM.search(t):
         return "A tiragem é no site, myastrologica.me/tarot (link da bio): a carta do dia é grátis."
@@ -112,14 +112,14 @@ def resposta(texto, semana):
 
 DM_MAPA = ("Oi! Aqui é a Astra, da Astrológica. Você comentou MAPA, então segue o link: "
            "https://myastrologica.me/ig?utm_source=ig_dm\n"
-           "É um PDF de 15 páginas, R$ 24,90, com Pix ou cartão. "
+           "É o seu mapa natal completo, em 15 páginas. "
            "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
 
 
 DM_2027 = ("Oi! Aqui é a Astra, da Astrológica. Você comentou 2027, então segue o link: "
            "https://myastrologica.me/previsao-2027?utm_source=ig_dm\n"
            "Lá você descobre grátis a palavra do seu 2027 e o seu mês mais forte. "
-           "O PDF completo, mês a mês pelo seu mapa, sai na hora: R$ 29,90, Pix ou cartão. "
+           "A leitura completa, mês a mês pelo seu mapa, fica pronta na hora. "
            "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
 
 
