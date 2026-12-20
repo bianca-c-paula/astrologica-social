@@ -1228,7 +1228,7 @@
  },
  {
   "id": "1219-previsao-2027",
-  "quando": "2026-12-19T20:00",
+  "quando": "2026-12-21T12:30",
   "imagens": [
    "1219-previsao-2027.jpg"
   ],
@@ -1241,7 +1241,7 @@
  },
  {
   "id": "1220-previsao-2027",
-  "quando": "2026-12-20T12:30",
+  "quando": "2026-12-28T20:00",
   "imagens": [
    "1220-previsao-2027.jpg"
   ],
@@ -1249,7 +1249,7 @@
  },
  {
   "id": "1220-previsao-story",
-  "quando": "2026-12-20T12:45",
+  "quando": "2026-12-21T12:45",
   "story": "1220-previsao-story.jpg"
  },
  {
