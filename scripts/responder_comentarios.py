@@ -94,8 +94,8 @@ def semana_atual(hoje):
 
 def resposta(texto, semana):
     if PREVISAO.search(plano(texto)):
-        return ("A Previsão 2027 é um PDF com os trânsitos de 2027 no seu mapa, mês a mês, R$ 29,90 "
-                "em myastrologica.me/2027 (link da bio). Sem a hora de nascimento também dá.")
+        return ("Em myastrologica.me/2027 (link da bio) você descobre grátis a palavra do seu 2027 e o seu mês mais forte. "
+                "O PDF completo, mês a mês pelo seu mapa, é R$ 29,90. Sem a hora de nascimento também dá.")
     i = signo_em(texto)
     if i is not None and semana:
         return f"{SIGNOS[i]} {GLIFO[i]} · {semana['casas'][i]}. {semana['textos'][i]} (semana {semana['titulo']})"
@@ -118,7 +118,8 @@ DM_MAPA = ("Oi! Aqui é a Astra, da Astrológica. Você comentou MAPA, então se
 
 DM_2027 = ("Oi! Aqui é a Astra, da Astrológica. Você comentou 2027, então segue o link: "
            "https://myastrologica.me/previsao-2027?utm_source=ig_dm\n"
-           "É a sua previsão de 2027 mês a mês, calculada pelo seu mapa: PDF na hora, R$ 29,90, Pix ou cartão. "
+           "Lá você descobre grátis a palavra do seu 2027 e o seu mês mais forte. "
+           "O PDF completo, mês a mês pelo seu mapa, sai na hora: R$ 29,90, Pix ou cartão. "
            "Sem a hora de nascimento também dá: só ficam de fora as casas e o ascendente.")
 
 
