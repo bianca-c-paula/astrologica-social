@@ -1,5 +1,30 @@
 [
   {
+    "id": "1221c-horoscopo",
+    "quando": "2026-12-21T20:16",
+    "imagens": [
+      "1221c-horo-00.jpg",
+      "1221c-horo-01.jpg",
+      "1221c-horo-02.jpg",
+      "1221c-horo-03.jpg",
+      "1221c-horo-04.jpg",
+      "1221c-horo-05.jpg",
+      "1221c-horo-06.jpg",
+      "1221c-horo-07.jpg",
+      "1221c-horo-08.jpg",
+      "1221c-horo-09.jpg",
+      "1221c-horo-10.jpg",
+      "1221c-horo-11.jpg",
+      "1221c-horo-12.jpg"
+    ],
+    "legenda": "Horóscopo da semana de 21 a 27 de dezembro para todos os signos.\n\nNa segunda, 21/12, o Sol entra em Capricórnio às 18h e começa o verão. Na quarta, 23/12, tem Lua Cheia em Câncer às 22h28, e em São Paulo ela nasce às 18h49, junto com o pôr do sol. No mesmo dia Mercúrio se alinha com Júpiter, bom pra conversar e combinar planos. Na sexta, dia de Natal, Mercúrio entra em Capricórnio. Em cada slide, o que muda pra você e o melhor dia da semana.\n\nComenta seu signo que eu te mando a sua semana.\n\n#horoscopodasemana #horoscopo #signos #astrologia #luacheia #luacheiaemcancer #solemcapricornio #capricornio #cancer #astrologiabrasil"
+  },
+  {
+    "id": "1221c-horo-story",
+    "quando": "2026-12-21T20:17",
+    "story": "1221c-horo-story.jpg"
+  },
+  {
     "id": "1221b-horoscopo-parte1",
     "quando": "2026-12-21T20:14",
     "imagens": [
